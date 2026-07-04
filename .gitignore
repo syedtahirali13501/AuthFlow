@@ -1,0 +1,13 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+## appsettings with secrets (optional but recommended)
+appsettings.Development.json
+
+## OS files
+.DS_Store
+Thumbs.db
